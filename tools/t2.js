@@ -1,0 +1,2 @@
+const S=require('../core.js');const w=S.makeWind({twd:0,tws:10},1);const c=S.makeCourse(450,1);const b=S.newBoat(0,-30,0);b.twa=1;let t=0,last=0;
+while(!b.finished&&t<200){b.py=b.y;b.tgt=S.aiTarget(c,b,w,t,1);const k=Math.sign(b.twa);S.stepBoat(b,w,t,.1,0);if(t>74&&t<80&&Math.round(t*10)%5==0)console.log(t.toFixed(1),(b.h*57.3).toFixed(0),(b.tgt*57.3).toFixed(0),b.x.toFixed(0),b.y.toFixed(0),b.v.toFixed(1),(b.twa*57.3).toFixed(0));if(false)console.log('tack',t.toFixed(1),'x',b.x.toFixed(0),'y',b.y.toFixed(0),'twa',(b.twa*57.3).toFixed(0));S.checkMarks(c,b,t);t+=.1;}

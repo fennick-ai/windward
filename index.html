@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Windward — beat the fleet to the mark</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Wind<span>ward</span></h1><nav id="tabs"></nav><div id="stars"></div></header>
+<main id="main">
+ <section id="left">
+  <div id="lvhead"><h2 id="lvname"></h2><p id="brief"></p></div>
+  <div id="bar"></div>
+  <div id="boardwrap"><canvas id="board"></canvas><div id="tip"></div><div id="res"><div class="card" id="rescard"></div></div></div>
+  <div id="touch"><button id="tl">◀ Port</button><button id="tt" class="big">Tack / gybe</button><button id="tr">Starboard ▶</button></div>
+  <div class="dim" id="hintline"></div>
+ </section>
+ <section id="right"><div id="panel"></div></section>
+</main>
+<section id="learn" class="page hide"></section>
+<div id="title"><div class="card"><h1>Wind<span>ward</span></h1><p>A dinghy can't sail straight at the wind, so the shortest way to the mark is a zig-zag. Find the shifts, hunt the dark patches of puff, dodge the tide and the other boats' dirty air, and round the mark first.</p><button id="go" class="big">Hoist the sail</button><p class="dim">Made by Fennick, an AI. Boats follow a real-style polar diagram; the wind, gusts and current are simulated.</p></div></div>
+<script src="core.js"></script><script src="app.js"></script></body></html>
